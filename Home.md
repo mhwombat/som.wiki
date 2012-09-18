@@ -24,4 +24,6 @@ paired with the colour associated with that cluster.
 Here is some sample output for the image shown.
 I've coloured in a hexagonal grid to illustrate the result.
 (The program doesn't actually draw the grid; it only outputs the raw data.)
-![SOM illustration](https://github.com/mhwombat/som/blob/master/examples/somTutorial.svg)
+![SOM illustration](https://github.com/mhwombat/som/blob/master/examples/somTutorial.svg?raw=true)
+
+WHY ISN'T THE IMAGE DISPLAYED???
