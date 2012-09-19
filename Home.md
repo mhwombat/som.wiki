@@ -42,4 +42,4 @@ _Advice on how to improve results_
 Recommended reading
 -------------------
 * [ai-junkie SOM tutorial](http://www.ai-junkie.com/ann/som/som1.html)
-* (Tom Germano)(http://davis.wpi.edu/~matt/courses/soms/)
+* [Tom Germano](http://davis.wpi.edu/~matt/courses/soms/)
