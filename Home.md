@@ -19,6 +19,8 @@ That might give you the impression that €124,000 is a typical price to pay for
 but that's nearly 25% higher than most people pay.
 There are other things you can measure, like the median, mode, range, and standard distribution.
 These will give you more information, but what if the distribution of prices is more complicated?
+What you probably want in this circumstance is to divide the data into bins by price.
+This could give you several typical prices, one for low-income housing, one for middle-income housing, etc.
 
 A SOM can be useful for situations like this.
 This example will give you a rough idea how it works.
