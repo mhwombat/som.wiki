@@ -7,6 +7,89 @@ grid. This implementation supports the use of non-numeric patterns.
 In layman's terms, a SOM can be useful when you you want to discover the
 underlying structure of some data.
 
+How it works
+------------
+Suppose you want to get a picture of the cost of housing in your neighbourhood.
+You have the sales price of every house sold in the last year, but now what?
+You could take the average price, but that alone doesn't tell you much about the distribution.
+
+For example, if 99 houses sold for €100,000, and one mansion sold for €2,500,000,
+the mean price is €124,000. 
+That might give you the impression that €124,000 is a typical price to pay for a home,
+but it's nearly 25% higher than most people pay.
+There are other things you can measure, like the median, mode, range, and standard distribution.
+These will give you more information, but what if the distribution of prices is more complicated?
+
+A SOM can be useful for situations like this.
+This example will give you a rough idea how it works.
+(Note that even if you have multiple values in each record, perhaps including non-numeric data, you can probably still use a SOM, as explained in the next section.)
+
+We could start with a 3x3 grid, and assign random numbers to each cell.
+
+    6494523 9404885 5322480
+    1340617 5284246 692037
+    8517022 5952110 4373129
+
+Now we go through the data set. For each value, we:
+
+* Identify the value in the grid that is closest to the input value.
+* Adjust that cell to be a bit closer to the input value.
+* Adjust the neighbouring cells to make them a little closer to the input value as well,
+but by a smaller amount.
+
+For example, suppose the first house sold for €125,500.
+The last cell in the middle row is the closest.
+If we adjust it by 10%, 692037 becomes 635383.
+If we then adjust the neighbouring cells by 5%, the grid will look like this:
+
+    6494523 8940916 5062631
+    1340617 5026309 635383
+    8517022 5660780 4160748
+
+As we process more and more data, something cool happens:
+The grid will become a sort of "map" of the housing prices.
+You can think of each cell as a bin containing prices.
+The value of the cell gives you an idea of the typical price in that bin.
+If you process the data several times, the map will become an even better representation of the input data.
+On each pass, we would probably reduce the amount of adjustment, so that the map gradually "settles".
+When working with a larger grid, we might adjust not only best matching cell and its neighbours, but cells that are a bit further away.
+With each pass, we would reduce the size of the "neighbourhood", again allowing the map to "settle".
+
+The explanation above was only intended to give you a general insight into how SOMs work.
+There are many excellent tutorials on SOMs (see "Recommended reading", below) that explain things from a maths perspective.
+
+How to use the SOM package
+--------------------------
+To use the `Som` module, of course you'll need some data, i.e., a bunch of records.
+A record could be just about anything, from a single numeric value
+to a set of fields which might be alphanumeric, boolean, or whatever.
+
+You need a way to measure how different two records are.
+This is your _distance metric_.
+The choice of distance metric is up to you; choosing a good metric is a bit of an art form.
+Assuming your records have multiple fields, you'll probably want to calculate some sort of difference between each corresponding pair of fields, 
+and then somehow combine those numbers into one number representing the difference between the records.
+When comparing two numeric values, you'll often want to subtract one from the other and use the absolute value of the result.
+When comparing two non-numeric values, you'll need to be a bit more creative.
+If you're comparing two street addresses, for example, you might use the distance between them.
+
+You also need a way to alter a record to make it slightly more similar to another record, which we will call the _target_.
+The amount of adjustment is controlled by the _learning rate_.
+Assuming again that your records have multiple fields, you'll probably want to adjust the value in each field to make it more similar to the corresponding field in the target.
+If a field is numeric, you might just tweak it by a percentage related to the learning rate.
+If the field is non-numeric, you can choose some other way that is appropriate to the type of data you're working with.
+For example, you might replace a street address with another address that is slightly closer to the target.
+
+Store your records using a type that implements the `Pattern` class (from the `Som` module).
+This requires you to implement `difference` and `makeSimilar`.
+Next, you need to choose a grid design with a suitable size and shape.
+Hexagonal grids are commonly used; see the `HexGrid` type in the `Grid` module.
+Finally, build a `GridMap` (see the `GridMap` module) and fill it with some suitable initial values.
+
+Now you are ready to train the SOM and use it to classify additional data.
+See the functions `train`, `trainBatch`, `classify` and `classifyAndTrain` in the `Som` module.
+The following example illustrates the process.
+
 Example
 -------
 The file 
