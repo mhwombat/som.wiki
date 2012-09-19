@@ -22,7 +22,7 @@ These will give you more information, but what if the distribution of prices is 
 
 A SOM can be useful for situations like this.
 This example will give you a rough idea how it works.
-(Note that even if you have multiple values in each record, perhaps including non-numeric data, you can probably still use a SOM, as explained in the next section.)
+(Note that even if you have multiple values in each record, or non-numeric data, you can probably still use a SOM, as explained in the next section.)
 
 We could start with a 3x3 grid, and assign random numbers to each cell.
 
