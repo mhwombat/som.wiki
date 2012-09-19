@@ -12,7 +12,6 @@ How it works
 Suppose you want to get a picture of the cost of housing in your neighbourhood.
 You have the sales price of every house sold in the last year, but now what?
 You could take the average price, but that alone doesn't tell you much about the distribution.
-
 For example, if 99 houses sold for €100,000, and one mansion sold for €2,500,000,
 the mean price is €124,000. 
 That might give you the impression that €124,000 is a typical price to pay for a home,
