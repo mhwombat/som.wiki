@@ -27,3 +27,9 @@ I've coloured in a hexagonal grid to illustrate the result.
 
 ![SOM illustration](https://github.com/mhwombat/som/blob/master/examples/somTutorial.png?raw=true)
 
+The SOM does a good job of representing the colours in the image. However, the gold in the cat's medallion, the yellow around its spots, and the pink of the cat's nose aren't shown. If we had used a bigger grid, it would probably show those colours as well.
+
+Recommended reading
+-------------------
+* [ai-junkie SOM tutorial](http://www.ai-junkie.com/ann/som/som1.html)
+* (Tom Germano)(http://davis.wpi.edu/~matt/courses/soms/)
