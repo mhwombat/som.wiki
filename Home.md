@@ -16,7 +16,7 @@ You could take the average price, but that alone doesn't tell you much about the
 For example, if 99 houses sold for €100,000, and one mansion sold for €2,500,000,
 the mean price is €124,000. 
 That might give you the impression that €124,000 is a typical price to pay for a home,
-but it's nearly 25% higher than most people pay.
+but that's nearly 25% higher than most people pay.
 There are other things you can measure, like the median, mode, range, and standard distribution.
 These will give you more information, but what if the distribution of prices is more complicated?
 
