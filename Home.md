@@ -29,6 +29,12 @@ I've coloured in a hexagonal grid to illustrate the result.
 
 The SOM does a good job of representing the colours in the image. However, the gold in the cat's medallion, the yellow around its spots, and the pink of the cat's nose aren't shown. If we had used a bigger grid, it would probably show those colours as well.
 
+To do
+-----
+_Discuss scaling and normalising data_
+_Discuss distance metrics_
+_Advice on how to improve results_
+
 Recommended reading
 -------------------
 * [ai-junkie SOM tutorial](http://www.ai-junkie.com/ann/som/som1.html)
