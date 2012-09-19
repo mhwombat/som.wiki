@@ -34,7 +34,9 @@ _Discuss classification_
 To do
 -----
 _Discuss scaling and normalising data_
+
 _Discuss distance metrics_
+
 _Advice on how to improve results_
 
 Recommended reading
