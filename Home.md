@@ -27,7 +27,7 @@ I've coloured in a hexagonal grid to illustrate the result.
 
 ![SOM illustration](https://github.com/mhwombat/som/blob/master/examples/somTutorial.png?raw=true)
 
-The SOM does a good job of representing the colours in the image. However, the gold in the cat's medallion, the yellow around its spots, and the pink of the cat's nose aren't shown. If we had used a bigger grid, it would probably show those colours as well.
+The SOM does a good job of representing the colours in the image. However, the gold in the cat's medallion, the yellow around its spots, and the pink of the cat's nose aren't shown. If we had used a bigger grid, it would probably show those colours as well. (You might think that the white of the cat's body is also missing, but those pixels are actually light blue because the cat's body is shiny and reflects the surroundings.)
 
 _Discuss classification_
 
