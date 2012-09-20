@@ -18,8 +18,9 @@ That might give you the impression that €124,000 is a typical price to pay for
 but that's nearly 25% higher than most people pay.
 There are other things you can measure, like the median, mode, range, and standard distribution.
 These will give you more information, but what if the distribution of prices is more complicated?
-What you probably want in this circumstance is to divide the data into bins by price.
-This could give you several typical prices, one for low-income housing, one for middle-income housing, etc.
+What you might want in this circumstance is to group the data into clusters by price.
+Each cluster could be labelled with a representative price.
+You might have one cluster for low-income housing, one for middle-income housing, one for upper-income housing, one for mansions, etc.
 
 A SOM can be useful for situations like this.
 This example will give you a rough idea how it works.
@@ -57,7 +58,7 @@ When working with a larger grid, we might adjust not only best matching cell and
 With each pass, we would reduce the size of the "neighbourhood", again allowing the map to "settle".
 
 The explanation above was only intended to give you a general insight into how SOMs work.
-There are many excellent tutorials on SOMs (see "Recommended reading", below) that explain things from a maths perspective.
+There are many excellent tutorials on SOMs (see "Recommended reading", below) that explain the maths behind it.
 
 How to use the SOM package
 --------------------------
