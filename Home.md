@@ -57,6 +57,9 @@ On each pass, we would probably reduce the amount of adjustment, so that the map
 When working with a larger grid, we might adjust not only best matching cell and its neighbours, but cells that are a bit further away.
 With each pass, we would reduce the size of the "neighbourhood", again allowing the map to "settle".
 
+Once you have finished training the map, you can use it to classify prices.
+I.e., given a price, you could query the map to find out which bin it belongs to.
+
 The explanation above was only intended to give you a general insight into how SOMs work.
 There are many excellent tutorials on SOMs (see "Recommended reading", below) that explain the maths behind it.
 
@@ -114,10 +117,10 @@ I've coloured in a hexagonal grid to illustrate the result.
 
 The SOM does a good job of representing the colours in the image. However, the gold in the cat's medallion, the yellow around its spots, and the pink of the cat's nose aren't shown. If we had used a bigger grid, it would probably show those colours as well. (You might think that the white of the cat's body is also missing, but those pixels are actually light blue because the cat's body is shiny and reflects the surroundings.)
 
-_Discuss classification_
-
 To do
 -----
+_Discuss classification_
+
 _Discuss scaling and normalising data_
 
 _Advice on how to improve results_
