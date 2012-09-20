@@ -78,7 +78,7 @@ If you're comparing two street addresses, for example, you might use the distanc
 You also need a way to alter a record to make it slightly more similar to another record, which we will call the _target_.
 The amount of adjustment is controlled by the _learning rate_.
 Assuming again that your records have multiple fields, you'll probably want to adjust the value in each field to make it more similar to the corresponding field in the target.
-If a field is numeric, you might just tweak it by a percentage related to the learning rate.
+If a field is numeric, you might tweak it by a percentage related to the learning rate.
 If the field is non-numeric, you can choose some other way that is appropriate to the type of data you're working with.
 For example, you might replace a street address with another address that is slightly closer to the target.
 
