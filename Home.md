@@ -103,7 +103,7 @@ builds a Self-Organising Map (SOM) based on the colours in an
 image. As the SOM learns the colours in the image, it builds a map of the
 colour distribution of the image. The map here is a hexagonal grid with 7
 tiles in it, so it divides the colours into 7 clusters. The value associated
-with each tile is the RGB value of the colour for that cluster.
+with each tile is the RGB value of the typical colour for that cluster.
 
 The program may take a minute or two to run.
 The output is the list of indices for the hexagonal grid,
