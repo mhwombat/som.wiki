@@ -60,6 +60,17 @@ With each pass, we would reduce the size of the "neighbourhood", again allowing 
 Once you have finished training the map, you can use it to classify prices.
 I.e., given a price, you could query the map to find out which bin it belongs to.
 
+Since there's only one variable in this example (the price of a house), you could simply graph
+the data to see where the peaks are.
+But what if you had lots of variables?
+You may not know a priori how the variables relate to each other.
+You might have a table with a hundred fields for each house sale (such as number of bedrooms, 
+number of bathrooms, whether or not there's a swimming pool, the postcode, how close it is to the
+nearest railway station, the seller's name, the buyer's name, the colour of the house, land area,
+whether or not a solicitor was involved, the name of the escrow agent).
+The price of the house probably depends on many of these variables, but to different degrees.
+A SOM can help you see the underlying structure in complex data.
+
 The explanation above was only intended to give you a general insight into how SOMs work.
 There are many excellent tutorials on SOMs (see "Recommended reading", below) that explain the maths behind it.
 
