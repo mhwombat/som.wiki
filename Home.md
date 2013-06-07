@@ -130,8 +130,6 @@ Here are the results from one sample run, which demonstrates that
 we did get a good "picture" of the data.
 
     [150230,77738,350021,891199]
-     ^^^^^^ ^^^^^ ^^^^^^ ^^^^^^
-     ~150k  ~75k  ~350k  ~900k
 
 Example: Pixel colours
 ----------------------
