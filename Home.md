@@ -106,8 +106,35 @@ Now you are ready to train the SOM and use it to classify additional data.
 See the functions `train`, `trainBatch`, `classify` and `classifyAndTrain` in the `Som` module.
 The following example illustrates the process.
 
-Example
--------
+Example: Housing prices
+-----------------------
+The file
+[housePrices.hs](https://github.com/mhwombat/som/blob/master/examples/housePrices.hs)
+ builds a Self-Organising Map (SOM) based on some (fake)
+housing prices. As the SOM learns the data, it builds a map of the
+data. The map here is a square grid with 4 tiles in it, so it divides
+the prices into 4 clusters. The value associated with each tile is the
+model ("typical" price) of the houses in that cluster.
+Since we only have one variable to analyse, simply graphing the data might
+be a better way to visualise it.
+However, this is a nice simple example of how to use the `som` package.
+
+The test data was randomly generated as follows:
+* 80 numbers from a Gaussian distribution with mean 75000
+* 200 numbers from a Gaussian distribution with mean 150000
+* 150 numbers from a Gaussian distribution with mean 350000
+* 40 numbers from a Gaussian distribution with mean 900000
+In each case, the standard deviation is 1000.
+With a SOM of four clusters, we might expect to see model values of approximately 75k, 150k, 350k and 900k (in any order), based on how the data was generated.
+Here are the results from one sample run, which demonstrates that
+we did get a good "picture" of the data.
+
+    [150230,77738,350021,891199]
+     ^^^^^^ ^^^^^ ^^^^^^ ^^^^^^
+     ~150k  ~75k  ~350k  ~900k
+
+Example: Pixel colours
+----------------------
 The file 
 [colour.hs](https://github.com/mhwombat/som/blob/master/examples/colours.hs)
 builds a Self-Organising Map (SOM) based on the colours in an
