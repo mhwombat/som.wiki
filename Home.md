@@ -129,7 +129,7 @@ With a SOM of four clusters, we might expect to see model values of approximatel
 Here are the results from one sample run, which demonstrates that
 we did get a good "picture" of the data.
 
-    [150230,77738,350021,891199]
+    [74707,150241,899627,349980]
 
 Example: Pixel colours
 ----------------------
