@@ -124,6 +124,7 @@ The test data was randomly generated as follows:
 * 200 numbers from a Gaussian distribution with mean 150000
 * 150 numbers from a Gaussian distribution with mean 350000
 * 40 numbers from a Gaussian distribution with mean 900000
+
 In each case, the standard deviation is 1000.
 With a SOM of four clusters, we might expect to see model values of approximately 75k, 150k, 350k and 900k (in any order), based on how the data was generated.
 Here are the results from one sample run, which demonstrates that
